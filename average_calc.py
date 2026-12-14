@@ -4,8 +4,8 @@
 # This program generates random numbers
 # between 1 and 100
 # using arrays
-import constants
 import random
+import constants
 
 
 def main():
